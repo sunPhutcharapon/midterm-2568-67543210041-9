@@ -1,4 +1,5 @@
 # C1 Context
+
 ระบบ Library Management System ถูกใช้งานโดย User ผ่าน Web Browser Web Client ติดต่อกับ Backend ผ่าน HTTP API
 Backend ประมวลผลคำขอและจัดเก็บข้อมูลในฐานข้อมูล SQLite
 
@@ -13,6 +14,7 @@ Backend ประมวลผลคำขอและจัดเก็บข้
 - External System
 
 # C2 Contrainer Diagram แสดงโครงสร้าง Layered Architecture
+
 \`\`\`
 ┌─────────────────────────────────────┐
 │     Presentation Layer              │
